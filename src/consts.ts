@@ -31,18 +31,18 @@ export const PROJECTS: Metadata = {
 export const SOCIALS: Socials = [
   {
     NAME: "X (FKA twitter)",
-    HREF: "https://x.com/iamneekk",
+    HREF: "https://x.neek.com.np",
   },
   {
     NAME: "github",
-    HREF: "https://github.com/iamneek"
+    HREF: "https://gh.neek.com.np"
   },
   {
     NAME: "linkedin",
-    HREF: "https://www.linkedin.com/in/neek-kafle",
+    HREF: "https://ln.neek.com.np",
   },
   {
     NAME: "instagram",
-    HREF: "https://www.instagram.com/theonly.neek_",
+    HREF: "https://in.neek.com.np",
   }
 ];
